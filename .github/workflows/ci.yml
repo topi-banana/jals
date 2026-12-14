@@ -1484,7 +1484,7 @@ jobs:
           } | tee corpus.md >> "$GITHUB_STEP_SUMMARY"
       - name: Comment corpus reports on PR
         if: always() && github.event_name == 'pull_request' && hashFiles('corpus.md') != ''
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: corpus-reports
           path: corpus.md
